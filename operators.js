@@ -7,7 +7,6 @@ console.log(x > y);
 console.log(x >= y);
 console.log(x == y);
 console.log(x === y);
-console.log(x !== y);
 
 //Logical Operators
 let age = true;
